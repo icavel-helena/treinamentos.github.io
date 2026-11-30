@@ -24,70 +24,260 @@
         <nav aria-label="Nesta página" class="self-start border-l border-slate-200 pl-4 lg:sticky lg:top-8">
           <h2 class="mb-3 text-sm font-semibold text-slate-900">Nesta página</h2>
           <ul class="space-y-2 text-sm text-slate-600">
-            <li><a class="hover:text-blue-700" href="#solicitacao">Seção 1</a></li>
-            <li><a class="hover:text-blue-700" href="#detalhes">Seção 2</a></li>
-            <li><a class="hover:text-blue-700" href="#acompanhamento">Seção</a></li>
+            <li><a class="hover:text-blue-700" href="#visao-geral">Visão geral da Agenda</a></li>
+            <li><a class="hover:text-blue-700" href="#tarefas">Criar e acompanhar Tarefas e Eventos</a>
+              <ul class="space-y-2 py-2 px-4 text-sm text-slate-600">
+                <li><a class="hover:text-blue-700" href="#tarefas-recorrentes">Tarefas Recorrentes</a></li>
+                <li><a class="hover:text-blue-700" href="#tarefas-designadas">Designadas a você</a></li>
+                <li><a class="hover:text-blue-700" href="#google-agenda">Sincronizar Eventos com Google Agenda</a></li>
+              </ul>
+            </li>
+            <li><a class="hover:text-blue-700" href="#reunioes">Reuniões</a></li>
+          
+            <li><a class="hover:text-blue-700" href="#notas-quadros">Minha Notas e Quadros Visuais</a></li>
+            <li><a class="hover:text-blue-700" href="#lembretes">Lembretes</a></li>
+            <li><a class="hover:text-blue-700" href="#lideres">Liderança</a>
+              <ul class="space-y-2 py-2 px-4 text-sm text-slate-600">
+                <li><a class="hover:text-blue-700" href="#designar-tarefas">Designar Tarefa</a></li>
+                <li><a class="hover:text-blue-700" href="#equipe">Minha Equipe</a></li>
+                <li><a class="hover:text-blue-700" href="#grupos">Grupos</a></li>
+              </ul>
+            </li>
           </ul>
         </nav>
 
         <article class="min-w-0">
-          <p class="text-sm font-medium uppercase tracking-wide text-blue-700">Tutorial demonstrativo</p>
+          <p class="text-sm font-medium uppercase tracking-wide text-blue-700">Tutorial</p>
           <h1 class="mt-2 text-4xl font-semibold tracking-tight text-slate-950">Agenda Icavel</h1>
           <p class="mt-4 text-lg leading-8 text-slate-600">
-            Veja como utilizar organizar suas tarefas e eventos na Agenda Icavel.
+            Veja como utilizar a Agenda Icavel para organizar suas tarefas e eventos.
           </p>
 
-          <section id="solicitacao" class="scroll-mt-8 border-b border-slate-200 py-8">
-            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Abrir solicitação</h2>
+          <section id="visao-geral" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Visão geral da Agenda</h2>
             <p class="mt-3 leading-7 text-slate-600">
-              Escolha a categoria mais próxima do assunto para encaminhar o pedido à equipe adequada.
+              A Agenda Icavel reúne calendário, tarefas e recursos de colaboração em um só lugar. O sistema ajuda cada pessoa a acompanhar suas atividades e permite que equipes organizem responsáveis, prazos, reuniões e rotinas.
+            </p>
+            <p class="mt-3 leading-7 text-slate-600">
+              Áreas principais:
+            </p>
+            <ul class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li><strong>Meu dia:</strong> visão resumida das atividades e eventos do dia.</li>
+              <li><strong>Calendário:</strong> consulte tarefas e eventos por mês, semana ou agenda; use essa área para criar e editar compromissos e atividades. Nos perfis com acesso à equipe, use Filtros → Filtrar por Equipe para consultar separadamente os eventos da equipe ou os seus eventos pessoais e aqueles em que você participa. O seletor de unidade permite ver os eventos de uma unidade ou, quando autorizado, de todas as unidades.</li>
+              <li><strong>Kanban:</strong> acompanhe tarefas em cartões e etapas. alterne entre <strong>Meu quadro</strong>, para suas tarefas, e <strong>Minha equipe</strong>, para acompanhar as tarefas da equipe (disponível conforme o perfil). Ao abrir um cartão, é possível consultar detalhes como descrição, checklist, comentários, anexos e histórico.</li>
+              <li><strong>Designações:</strong> atribua tarefas a membros da equipe ou consulte as atribuídas a você.</li>
+              <li><strong>Minhas Notas:</strong> crie e organize suas anotações pessoais.</li>
+              <li><strong>Reuniões:</strong> organize reuniões, participantes, anotações e tarefas relacionadas.</li>
+            </ul>
+          </section>
+
+          <section id="tarefas" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Criar e Acompanhar Tarefas e Eventos</h2>
+            <p class="mt-3 leading-7 text-slate-600">
+              Para criar uma nova tarefa, você pode acessar a página do Calendário ou do Kanban.
+            </p>
+            <ul class="mt-4 list-disc py-4 pl-6 leading-7 text-slate-600">
+              <li><strong>Tarefa</strong> é algo que precisa ser feito e acompanhado até a conclusão.</li>
+              <li><strong>Evento</strong> é um compromisso com horário de início e término.</li>
+            </ul>
+            <h3 class="text-xl py-4 font-semibold tracking-tight text-slate-900">Tarefas</h3>
+            <p class="mt-3 leading-7 text-slate-600">
+              <strong>No Calendário</strong>, clique no botão com o ícone de lista para criar uma tarefa.
             </p>
             <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
-              <li>Selecione “Nova solicitação”.</li>
-              <li>Escolha uma categoria e informe um título objetivo.</li>
-              <li>Confira os dados antes de enviar.</li>
+              <li>Informe título, data, unidade e prioridade. Horário e descrição podem ser adicionados conforme necessário.</li>
+              <li>Se a atividade tiver um prazo posterior, informe a data final. Até essa data, ela não será considerada atrasada.</li>
+              <li>Selecione quem poderá vê-la e, quando disponível, designe responsáveis.</li>
+              <li>Ao deixar marcado a opção <strong>"Mostrar no Kanban"</strong>, a tarefa será exibida na página do Kanban, caso contrário, ela ficará apenas no Calendário.</li>
+              <li> Ao clicar sobre a tarefa, você pode visualizar os detalhes, bem como adicionar anexos.</li>
             </ol>
-            <label class="mt-5 flex cursor-pointer items-start gap-3 text-slate-700">
-              <input data-tutorial-step type="checkbox" class="mt-1 size-4 accent-blue-700" />
-              <span>Escolhi uma categoria e registrei um título claro.</span>
-            </label>
+            <p class="mt-3 leading-7 text-slate-600">
+              <strong>No Kanban</strong>, clique no botão "Nova atividade" e preencha os detalhes necessários, semelhante ao processo no Calendário. Ao ser criada, tanto no Kanban quanto no Calendário, a tarefa fica na coluna "Caixa de entrada" por padrão, mas você pode movê-la entre as colunas, alterando o status da tarefa. Ao clicar sobre a tarefa, você pode visualizar os detalhes dela e editá-la.
+            </p>
+
+            <h3 class="text-xl py-4 font-semibold tracking-tight text-slate-900">Eventos</h3>
+            <p class="mt-3 leading-7 text-slate-600">
+              <strong>No Calendário</strong>, clique no botão com o ícone de calendário para criar um evento.
+            </p>
+            <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li>Informe o título e os horários de início e término.</li>
+              <li>Para um compromisso que dure mais de um dia, marque Informar data final e escolha a data de encerramento.</li>
+              <li>Adicione uma observação ou configure lembretes, se desejar.</li>
+            </ol>
+
+            <section id="tarefas-designadas" class="scroll-mt-8 py-8 px-8">
+              <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Tarefas designadas a você</h2>
+              <p class="mt-3 leading-7 text-slate-600">
+                As tarefas designadas são tarefas atribuídas a você pela sua liderança. Para consultá-las, siga o passo a passo abaixo.
+              </p>
+              <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+                <li>Abra <strong>Designações</strong>. A aba <strong>Para mim</strong> mostra as tarefas que outras pessoas designaram a você.</li>
+                <li>Pesquise pelo nome da tarefa, use os filtros de status e confira no cartão quem designou, o prazo e uma possível nota.</li>
+                <li>Se a tarefa estiver <strong>Pendente</strong>, escolha <strong>Aceitar</strong> ou <strong>Recusar</strong>. Depois de aceitá-la, você poderá usar Marcar como concluída quando terminar.</li>
+              </ol>
+              <p class="mt-3 leading-7 text-slate-600">
+                Depois que uma tarefa designada é aceita, ela passa a ser exibida no Calendário e Kanban, também.
+              </p>
+              <p class="mt-3 leading-7 text-slate-600">
+                O status da designação ajuda você e quem distribuiu a tarefa a acompanhar o aceite e a conclusão. Se não encontrar uma tarefa, confira se a busca foi limpa e se o filtro de status está em <strong>Todos.</strong>
+              </p>
+            </section>
+
+            <section id="tarefas-recorrentes" class="scroll-mt-8 py-8 px-8">
+              <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Tarefas Recorrentes</h2>
+              <p class="mt-3 leading-7 text-slate-600">
+                Tarefas recorrentes são aquelas que acontecem com alguma frequência. Para criar uma tarefa recorrente, basta selecionar o tipo de recorrência no momento da criação. Caso você queira tornar recorrente uma tarefa que já exite, basta editá-la e configurar a recorrência.
+              </p>
+              <p class="mt-3 leading-7 text-slate-600">
+                Atividades recorrentes podem ser exibidas no Kanban; a opção Atividade de rotina faz com que uma ocorrência não realizada seja encerrada no fim do dia, sem ficar atrasada.
+              </p>
+              <p class="mt-3 leading-7 text-slate-600">
+                Ao definir uma tarefa recorrente, ela será mostrada conforme a configuração: diariamente, semanalmente ou mensalmente. Você pode adicionar um anexo em uma e aparece em todas; Pode, também, editá-las sepradamente. 
+              </p>
+            </section>
+
+            <section id="google-agenda" class="scroll-mt-8 py-8 px-8">
+              <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Sincronizar agenda de eventos com o Google Agenda</h2>
+              <p class="mt-3 leading-7 text-slate-600">
+                Ao conectar a Agenda Icavel com o Google Agenda, os eventos e tarefas são sincronixzados em segundo plano e passam a aparecem no sistema di Google. A primeira sincronização e alterações recentes podem levar alguns instantes para aparecer no Google Agenda.
+              <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+                <li>No rodapé do menu lataral, clique sobre seu nome.</li>
+                <li>Clique na opção "Conectar com o Google" e siga o passo a passo que aparecerá na tela.</li>
+              </ol>
+            </section>
+          </section>
+          <section id="reunioes" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Reuniões</h2>
+            <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li>Abra a aba reuniões e selecione <strong>"Nova Reunião"</strong></li>
+              <li>Preencha o título e, se desejar, o objetivo. Informe o início e, se necessário, o término; escreva a pauta, escolha uma unidade e selecione os participantes</li>
+              <li>Clique em <strong>"Criar reunião"</strong>. A sala Jitsi é gerada junto com a reunião.</li>
+              <li>Abra a reunião na lista para acessar a sala. Se a sala não estiver disponível, peça ajuda ao administrador.</li>
+              <li>Atualize o status para <strong>Em andamento</strong> quando a reunião começar, <strong>Concluída</strong> ao encerrá-la ou <strong>Cancelada</strong> se ela não acontecer; selecione <strong>Salvar registro</strong>.</li>
+              <li><strong>Evento</strong> é um compromisso com horário de início e término.</li>
+              <li>Use <strong>Anotações</strong> compartilhadas para registrar os pontos discutidos e clique em <strong>Salvar anotações</strong>.</li>
+              <li>Registre os resultados na seção <strong>Decisões</strong> e salve pelo botão <strong>Salvar registro.</strong></li>
+              <li>Em <strong>Tarefas da reunião</strong>, informe o título da tarefa, escolha um participante responsável, defina o prazo e a prioridade e, se necessário, acrescente uma orientação.</li>
+              <li>Clique em <strong>Criar e distribuir tarefa</strong> para registrar o acompanhamento.</li>
+              <li>Para consultar o registro completo, escolha <strong>Visualizar ata</strong>. Na página da ata, use <strong>Imprimir ou salvar em PDF</strong> para guardar ou compartilhar uma cópia.</li>
+            </ol>
+          </section>
+          
+          <section id="notas-quadros" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Minhas Notas e Quadros Visuais</h2>
+            <p class="mt-3 leading-7 text-slate-600">
+              As duas áreas ajudam a organizar informações, mas de formas diferentes:
+            </p>
+            <ul class="mt-4 list-disc py-4 pl-6 leading-7 text-slate-600">
+              <li><strong>Minhas notas</strong> é um espaço pessoal para escrever ideias, registros e informações de trabalho.</li>
+              <li><strong>Quadros visuais</strong> organiza ideias e projetos em cartões posicionados livremente, com opção de compartilhamento controlado.</li>
+            </ul>
+            <h3 class="text-xl font-semibold tracking-tight text-slate-900">Minhas notas</h3>
+            <p class="mt-3 leading-7 text-slate-600">
+              Use uma nota para guardar um lembrete, registrar uma ideia ou manter informações úteis para uma tarefa ou reunião.
+            </p>
+            <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li>Abra <strong>Minhas notas</strong> e selecione <strong>Nova nota.</strong></li>
+              <li>Escreva um título e o conteúdo. As alterações são salvas automaticamente; confira o indicador Salvo automaticamente.</li>
+              <li>Use as opções para escolher uma cor, fixar a nota ou vinculá-la a uma tarefa ou reunião.</li>
+              <li>Pesquise notas pelo campo <strong>Pesquisar notas.</strong> Para tirar uma nota da lista principal sem excluí-la, escolha <strong>Arquivar</strong>; use Ver arquivadas para consultá-la depois.</li>
+            </ol>
+
+            <h3 class="text-xl py-2 font-semibold tracking-tight text-slate-900">Quadros visuais</h3>
+            <p class="mt-3 leading-7 text-slate-600">
+              Use um quadro para planejar um projeto, agrupar ideias ou organizar tópicos de uma reunião de forma visual.            
+            </p>
+            <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li>Abra Quadros visuais e escolha Novo quadro para começar do zero, ou Modelos para usar uma estrutura pronta.</li>
+              <li>Dentro do quadro, selecione <li>Adicionar cartão</li>. Dê um título ao cartão e escreva a ideia, tarefa ou informação.</li>
+              <li>Arraste os cartões para organizá-los. Se desejar, dê um nome ao grupo e escolha uma cor para facilitar a leitura.</li>
+              <li>Se precisar trabalhar com outras pessoas, escolha <strong>Compartilhar</strong> e defina a permissão: <strong>Leitura</strong> para consultar ou <strong>Edição</strong> para alterar e mover cartões.</li>
+            </ol>
+            
+          </section>
+          <section id="lembretes" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Lembretes</h2>
+            <p class="mt-3 leading-7 text-slate-600">
+              Os lembretes avisam sobre tarefas, prazos, reuniões, eventos e reservas de frota. Você pode configurar preferências gerais e, em tarefas ou eventos, escolher avisos diferentes para aquele item.
+            </p>
+            <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li>Abra <strong>Notificações</strong> e vá até <strong>Preferências.</strong></li>
+              <li>Ative os tipos de aviso que deseja receber: Tarefas e prazos ou Reuniões. Para eventos, use a preferência de Reuniões.</li>
+              <li>Escolha com quanta antecedência deseja ser avisado e clique em <strong>Salvar preferências.</strong></li>
+              <li>Mantenha Central de notificações ativada para receber avisos dentro do sistema.</li>
+            </ol>
+            <p class="mt-3 leading-7 text-slate-600">
+              Se quiser pausar os avisos em determinado período, ative Horário silencioso e escolha os horários em Das e Até. Os avisos recebidos nesse intervalo ficam guardados e aparecem quando ele terminar.
+            </p>
+            <p class="mt-3 leading-7 text-slate-600">
+              Abra Notificações para ver os avisos recebidos. Se estiver faltando um lembrete, confira se o tipo de notificação está ativado, se a Central está ligada e se o item não foi configurado para não enviar avisos.
+            </p>
+            <p class="mt-3 leading-7 text-slate-600">
+              Ao criar ou editar uma tarefa ou evento, encontre a seção <strong>Lembretes:</strong>
+            </p>
+             <ul class="mt-4 list-disc py-4 pl-6 leading-7 text-slate-600">
+              <li>Por padrão, o item usa suas preferências pessoais.</li>
+              <li>Escolha <strong>Personalizar</strong> para selecionar um ou mais avisos antes do horário ou prazo.</li>
+              <li>Se não quiser avisos para aquele item, escolha <strong>Não enviar lembrete para este item.</strong></li>
+              <li>Para voltar às suas preferências pessoais, escolha <strong>Usar padrão.</strong></li>
+            </ul>
+          </section>
+          <section id="lideres" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Liderança</h2>
+            <section id="designar-tarefas" class="scroll-mt-8 border-b border-slate-200 py-8">
+              <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Designar Tarefas</h2>
+              <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+                <li>Abra <strong>Designações</strong> e escolha <strong>Criar e designar tarefa</strong>, ou abra o formulário de criação de tarefa.</li>
+                <li>Preencha os dados da tarefa, como título, data, unidade e prioridade.</li>
+                <li>Na seção <strong>Designar para</strong>, selecione <strong>Todos</strong> para procurar pessoas na lista inteira ou <strong>Por Grupo</strong> para filtrar os membros de um grupo. Depois, selecione cada responsável; é possível escolher mais de uma pessoa. Se quiser, escreva uma nota para os responsáveis.</li>
+                <li>Salve a tarefa. Se estiver criando uma nova, o botão será <strong>Salvar e Designar</strong>. Para uma tarefa já cadastrada, use <strong>Designar responsáveis</strong> no menu da tarefa.</li>
+              </ol>
+            </section>
+            <section id="equipe" class="scroll-mt-8 border-b border-slate-200 py-8">
+              <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Minha equipe</h2>
+              <p class="mt-3 leading-7 text-slate-600">
+                <strong>Minha equipe</strong> no menu lateral é um espaço de acompanhamento da liderança. Ela mostra o calendário mensal e o progresso dos membros dos grupos que você lidera ou gerencia — não é a lista das tarefas designadas a você.
+              </p>
+              <ul class="mt-4 list-disc py-4 pl-6 leading-7 text-slate-600">
+                <li>Em <strong>Calendário</strong>, escolha um grupo e mês para ver as tarefas por membro. Os cartões dos membros resumem tarefas totais, concluídas, pendentes e atrasadas; selecione um membro para filtrar a visualização e clique em um dia com tarefas para ver os detalhes.</li>
+                <li>Em <strong>Designações</strong>, consulte as tarefas atribuídas aos membros do grupo no período e use + Designar para distribuir uma nova tarefa</li>
+                <li>Alguns perfis também veem a aba <strong>Usuários</strong>, com informações dos usuários da aplicação.</li>
+              </ul>
+              <p class="mt-3 leading-7 text-slate-600">
+                Se a página não mostrar uma equipe, confira se você criou um grupo ou foi definido como líder dele em Grupos. Perfis administrativos podem ter acesso a outros grupos.
+              </p>
+              <ul class="mt-4 list-disc py-4 pl-6 leading-7 text-slate-600">
+                <li>Em <strong>Designações</strong>abra a aba Minha equipe para acompanhar as tarefas que você distribuiu. Pesquise por tarefa, responsável ou unidade e filtre por status.</li>
+                <li>No <strong>Kanban</strong>, escolha o quadro Minha equipe para visualizar as atividades da equipe e filtre por Todos os meus liderados ou por uma pessoa específica.</li>
+                <li>O painel <strong>Liderança</strong> resume atividades em aberto, atrasos, tarefas aguardando ação e carga planejada.</li>
+              </ul>
+            </section>
+            <section id="grupos" class="scroll-mt-8 border-b border-slate-200 py-8">
+              <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Grupos</h2>
+              <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+                <li>Abra <strong>Grupos de Trabalho</strong> e escolha <strong>Novo Grupo</strong></li>
+                <li>Informe o nome e, se desejar, a descrição e a cor.</li>
+                <li>Escolha um tipo: <strong>Personalizado</strong> para selecionar membros manualmente, <strong>Por Unidade</strong> ou <strong>Por Cargo</strong> para criar um grupo automático com base nesse critério.</li>
+                <li>Selecione os membros. Para indicar uma liderança dentro do grupo, use <strong>Tornar líder</strong> ao lado da pessoa.</li>
+                <li>Clique em <strong>Criar Grupo</strong>. Para alterar um grupo existente, use <strong>Editar</strong>.</li>
+              </ol>
+            </section>
           </section>
 
-          <section id="detalhes" class="scroll-mt-8 border-b border-slate-200 py-8">
-            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Adicionar detalhes</h2>
+          <!-- <section id="solicitacao" class="scroll-mt-8 border-b border-slate-200 py-8">
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Título Seção</h2>
             <p class="mt-3 leading-7 text-slate-600">
-              Descreva o que aconteceu e inclua as informações necessárias para reproduzir ou analisar a situação.
+              Parágrafo 1
             </p>
-            <ul class="mt-4 list-disc space-y-2 pl-6 leading-7 text-slate-600">
-              <li>Informe quando o problema começou.</li>
-              <li>Descreva as ações realizadas e a mensagem exibida.</li>
-              <li>Evite incluir senhas ou dados pessoais desnecessários.</li>
-            </ul>
+            <ol class="mt-4 list-decimal space-y-2 pl-6 leading-7 text-slate-600">
+              <li>Passo a passo</li>
+            </ol>
             <details class="mt-4 border-l-2 border-blue-200 pl-4 text-sm text-slate-600">
-              <summary class="cursor-pointer font-medium text-slate-700">Exemplo de descrição</summary>
-              <p class="mt-2 leading-6">“Ao consultar o pedido de demonstração, a página exibiu uma mensagem de indisponibilidade às 10h. Tentei novamente e o resultado foi o mesmo.”</p>
+              <summary class="cursor-pointer font-medium text-slate-700">Conteúdo adicional</summary>
+              <p class="mt-2 leading-6">Aqui</p>
             </details>
-            <label class="mt-5 flex cursor-pointer items-start gap-3 text-slate-700">
-              <input data-tutorial-step type="checkbox" class="mt-1 size-4 accent-blue-700" />
-              <span>Incluí contexto suficiente sem compartilhar informações sensíveis.</span>
-            </label>
-          </section>
+          </section> -->
 
-          <section id="acompanhamento" class="scroll-mt-8 py-8">
-            <h2 class="text-2xl font-semibold tracking-tight text-slate-900">Acompanhar atendimento</h2>
-            <p class="mt-3 leading-7 text-slate-600">
-              A lista de solicitações mostra o identificador, o status atual e as últimas atualizações.
-            </p>
-            <ul class="mt-4 list-disc space-y-2 pl-6 leading-7 text-slate-600">
-              <li>Guarde o número do protocolo.</li>
-              <li>Abra a solicitação para ler comentários e pedidos de informação.</li>
-              <li>Responda no próprio registro para manter o histórico organizado.</li>
-            </ul>
-            <label class="mt-5 flex cursor-pointer items-start gap-3 text-slate-700">
-              <input data-tutorial-step type="checkbox" class="mt-1 size-4 accent-blue-700" />
-              <span>Localizei o protocolo e o status da solicitação.</span>
-            </label>
-          </section>
         </article>
       </div>
     </main>
